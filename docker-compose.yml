@@ -3,7 +3,7 @@
 #   docker compose up -d
 services:
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     container_name: nexora-postgres
     restart: unless-stopped
     environment:
