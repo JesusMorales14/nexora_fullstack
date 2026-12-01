@@ -25,7 +25,7 @@ services:
 
   # Local SMTP server that captures every email (password resets...). Web UI: http://localhost:8025
   mailpit:
-    image: axllent/mailpit:v1.33.0
+    image: axllent/mailpit:v1.34.0
     container_name: nexora-mailpit
     restart: unless-stopped
     ports:
